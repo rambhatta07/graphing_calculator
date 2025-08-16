@@ -1,0 +1,6 @@
+tk
+mysql-connector-python
+numpy
+sympy
+matplotlib
+pillow
